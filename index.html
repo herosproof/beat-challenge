@@ -1,7 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no">
 <head>
 <meta charset="UTF-8">
+<meta name="google" content="notranslate">
+<script src="/icons/icons.js?v=2"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
@@ -330,43 +332,43 @@ const LUMI_OUTRO = {en:"Phew! How did you do? Nice rhythm, hero!", jp:"ふぅ〜
    ══════════════════════════════════════════════════════════════ */
 const WORD_SETS = [
   { id:'numbers', name:'Numbers', jp:'すうじ', emoji:'🔢', words:[
-    {en:'one',icon:'1️⃣',jp:'いち'},{en:'two',icon:'2️⃣',jp:'に'},{en:'three',icon:'3️⃣',jp:'さん'},
-    {en:'four',icon:'4️⃣',jp:'よん'},{en:'five',icon:'5️⃣',jp:'ご'},{en:'six',icon:'6️⃣',jp:'ろく'},
-    {en:'seven',icon:'7️⃣',jp:'なな'},{en:'eight',icon:'8️⃣',jp:'はち'},{en:'nine',icon:'9️⃣',jp:'きゅう'},
-    {en:'ten',icon:'🔟',jp:'じゅう'},
+    {en:'one',icon:'⟦one⟧',jp:'いち'},{en:'two',icon:'⟦two⟧',jp:'に'},{en:'three',icon:'⟦three⟧',jp:'さん'},
+    {en:'four',icon:'⟦four⟧',jp:'よん'},{en:'five',icon:'⟦five⟧',jp:'ご'},{en:'six',icon:'⟦six⟧',jp:'ろく'},
+    {en:'seven',icon:'⟦seven⟧',jp:'なな'},{en:'eight',icon:'⟦eight⟧',jp:'はち'},{en:'nine',icon:'⟦nine⟧',jp:'きゅう'},
+    {en:'ten',icon:'⟦ten⟧',jp:'じゅう'},
   ]},
   { id:'colors', name:'Colors', jp:'いろ', emoji:'🌈', words:[
-    {en:'red',icon:'🔴',jp:'あか'},{en:'blue',icon:'🔵',jp:'あお'},{en:'green',icon:'🟢',jp:'みどり'},
-    {en:'yellow',icon:'🟡',jp:'きいろ'},{en:'purple',icon:'🟣',jp:'むらさき'},{en:'orange',icon:'🟠',jp:'オレンジ'},
-    {en:'pink',icon:'🌸',jp:'ピンク'},{en:'brown',icon:'🟤',jp:'ちゃいろ'},{en:'black',icon:'⚫',jp:'くろ'},
-    {en:'white',icon:'⚪',jp:'しろ'},
+    {en:'red',icon:'⟦red⟧',jp:'あか'},{en:'blue',icon:'⟦blue⟧',jp:'あお'},{en:'green',icon:'⟦green⟧',jp:'みどり'},
+    {en:'yellow',icon:'⟦yellow⟧',jp:'きいろ'},{en:'purple',icon:'⟦purple⟧',jp:'むらさき'},{en:'orange',icon:'⟦orange_color⟧',jp:'オレンジ'},
+    {en:'pink',icon:'⟦pink⟧',jp:'ピンク'},{en:'brown',icon:'⟦brown⟧',jp:'ちゃいろ'},{en:'black',icon:'⟦black⟧',jp:'くろ'},
+    {en:'white',icon:'⟦white⟧',jp:'しろ'},
   ]},
   { id:'weather', name:'Weather', jp:'てんき', emoji:'⛅', words:[
-    {en:'sunny',icon:'☀️',jp:'はれ'},{en:'rainy',icon:'🌧️',jp:'あめ'},{en:'cloudy',icon:'☁️',jp:'くもり'},
-    {en:'snowy',icon:'❄️',jp:'ゆき'},{en:'windy',icon:'💨',jp:'かぜ'},{en:'stormy',icon:'⛈️',jp:'あらし'},
-    {en:'hot',icon:'🥵',jp:'あつい'},{en:'cold',icon:'🥶',jp:'さむい'},
+    {en:'sunny',icon:'⟦sunny⟧',jp:'はれ'},{en:'rainy',icon:'⟦rainy⟧',jp:'あめ'},{en:'cloudy',icon:'⟦cloudy⟧',jp:'くもり'},
+    {en:'snowy',icon:'⟦snowy⟧',jp:'ゆき'},{en:'windy',icon:'⟦windy⟧',jp:'かぜ'},{en:'stormy',icon:'⟦stormy⟧',jp:'あらし'},
+    {en:'hot',icon:'⟦hot⟧',jp:'あつい'},{en:'cold',icon:'⟦cold⟧',jp:'さむい'},
   ]},
   { id:'directions', name:'Directions', jp:'ほうこう', emoji:'🧭', words:[
-    {en:'up',icon:'⬆️',jp:'うえ'},{en:'down',icon:'⬇️',jp:'した'},{en:'left',icon:'⬅️',jp:'ひだり'},
-    {en:'right',icon:'➡️',jp:'みぎ'},{en:'stop',icon:'🛑',jp:'とまれ'},{en:'go',icon:'✅',jp:'すすめ'},
-    {en:'turn',icon:'🔄',jp:'まがる'},{en:'straight',icon:'⏫',jp:'まっすぐ'},
+    {en:'up',icon:'⟦up⟧',jp:'うえ'},{en:'down',icon:'⟦down⟧',jp:'した'},{en:'left',icon:'⟦left⟧',jp:'ひだり'},
+    {en:'right',icon:'⟦right⟧',jp:'みぎ'},{en:'stop',icon:'⟦stop⟧',jp:'とまれ'},{en:'go',icon:'⟦go⟧',jp:'すすめ'},
+    {en:'turn',icon:'⟦turn⟧',jp:'まがる'},{en:'straight',icon:'⟦straight⟧',jp:'まっすぐ'},
   ]},
   { id:'animals', name:'Animals', jp:'どうぶつ', emoji:'🐾', words:[
-    {en:'cat',icon:'🐱',jp:'ねこ'},{en:'dog',icon:'🐶',jp:'いぬ'},{en:'bird',icon:'🐦',jp:'とり'},
-    {en:'fish',icon:'🐟',jp:'さかな'},{en:'rabbit',icon:'🐰',jp:'うさぎ'},{en:'bear',icon:'🐻',jp:'くま'},
-    {en:'lion',icon:'🦁',jp:'ライオン'},{en:'frog',icon:'🐸',jp:'かえる'},{en:'horse',icon:'🐴',jp:'うま'},
-    {en:'pig',icon:'🐷',jp:'ぶた'},{en:'monkey',icon:'🐵',jp:'さる'},{en:'elephant',icon:'🐘',jp:'ぞう'},
+    {en:'cat',icon:'⟦cat⟧',jp:'ねこ'},{en:'dog',icon:'⟦dog⟧',jp:'いぬ'},{en:'bird',icon:'⟦bird⟧',jp:'とり'},
+    {en:'fish',icon:'⟦fish⟧',jp:'さかな'},{en:'rabbit',icon:'⟦rabbit⟧',jp:'うさぎ'},{en:'bear',icon:'⟦bear⟧',jp:'くま'},
+    {en:'lion',icon:'⟦lion⟧',jp:'ライオン'},{en:'frog',icon:'⟦frog⟧',jp:'かえる'},{en:'horse',icon:'⟦horse⟧',jp:'うま'},
+    {en:'pig',icon:'⟦pig⟧',jp:'ぶた'},{en:'monkey',icon:'⟦monkey⟧',jp:'さる'},{en:'elephant',icon:'⟦elephant⟧',jp:'ぞう'},
   ]},
   { id:'sports', name:'Sports', jp:'スポーツ', emoji:'🏀', words:[
-    {en:'basketball',icon:'🏀',jp:'バスケットボール'},{en:'tennis',icon:'🎾',jp:'テニス'},{en:'soccer',icon:'⚽',jp:'サッカー'},
-    {en:'baseball',icon:'⚾',jp:'やきゅう'},{en:'swimming',icon:'🏊🏾‍♀️',jp:'すいえい'},{en:'skiing',icon:'⛷️',jp:'スキー'},
-    {en:'volleyball',icon:'🏐',jp:'バレーボール'},{en:'rugby',icon:'🏉',jp:'ラグビー'},
+    {en:'basketball',icon:'⟦basketball⟧',jp:'バスケットボール'},{en:'tennis',icon:'⟦tennis⟧',jp:'テニス'},{en:'soccer',icon:'⟦soccer⟧',jp:'サッカー'},
+    {en:'baseball',icon:'⟦baseball⟧',jp:'やきゅう'},{en:'swimming',icon:'⟦swimming⟧',jp:'すいえい'},{en:'skiing',icon:'⟦skiing⟧',jp:'スキー'},
+    {en:'volleyball',icon:'⟦volleyball⟧',jp:'バレーボール'},{en:'rugby',icon:'⟦rugby⟧',jp:'ラグビー'},
   ]},
   { id:'food', name:'Food', jp:'たべもの', emoji:'🍔', words:[
-    {en:'hamburger',icon:'🍔',jp:'ハンバーガー'},{en:'pizza',icon:'🍕',jp:'ピザ'},{en:'donut',icon:'🍩',jp:'ドーナツ'},
-    {en:'cookie',icon:'🍪',jp:'クッキー'},{en:'sandwich',icon:'🥪',jp:'サンドイッチ'},{en:'hotdog',icon:'🌭',jp:'ホットドッグ'},
-    {en:'ice cream',icon:'🍦',jp:'アイスクリーム'},{en:'pie',icon:'🥧',jp:'パイ'},{en:'steak',icon:'🥩',jp:'ステーキ'},
-    {en:'sushi',icon:'🍣',jp:'すし'},
+    {en:'hamburger',icon:'⟦hamburger⟧',jp:'ハンバーガー'},{en:'pizza',icon:'⟦pizza⟧',jp:'ピザ'},{en:'donut',icon:'⟦donut⟧',jp:'ドーナツ'},
+    {en:'cookie',icon:'⟦cookie⟧',jp:'クッキー'},{en:'sandwich',icon:'⟦sandwich⟧',jp:'サンドイッチ'},{en:'hotdog',icon:'⟦hotdog⟧',jp:'ホットドッグ'},
+    {en:'ice cream',icon:'⟦icecream⟧',jp:'アイスクリーム'},{en:'pie',icon:'⟦pie⟧',jp:'パイ'},{en:'steak',icon:'⟦steak⟧',jp:'ステーキ'},
+    {en:'sushi',icon:'⟦sushi⟧',jp:'すし'},
   ]},
 ];
 
