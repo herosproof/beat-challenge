@@ -174,6 +174,10 @@ footer{margin-top:48px;text-align:center;padding:26px 0;border-top:1px solid rgb
 .btn-hub:hover{color:var(--gold-light);border-color:rgba(245,158,11,.4);}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important;}html{scroll-behavior:auto;}}
+/* touch sizes: every control at least 44px (fingers on school tablets) */
+.btn-hub{min-height:44px;display:inline-flex;align-items:center;justify-content:center;}
+.speed-row button{min-height:44px;}
+.exit-btn{min-width:44px;min-height:44px;}
 </style>
 </head>
 <body>
@@ -191,7 +195,7 @@ footer{margin-top:48px;text-align:center;padding:26px 0;border-top:1px solid rgb
     <div class="vn-btns" id="vn-btns">
       <button class="vn-btn primary" id="again-btn">🔁 Same set again · もう一回</button>
       <button class="vn-btn ghost" id="newset-btn">🎲 Pick a new set · 別のセット</button>
-      <a class="vn-btn ghost" href="https://herosproof.github.io">🏠 Home · ホーム</a>
+      <a class="vn-btn ghost" href="https://herosproof.com/">🏠 Home · ホーム</a>
     </div>
   </div>
 </div>
@@ -220,7 +224,7 @@ footer{margin-top:48px;text-align:center;padding:26px 0;border-top:1px solid rgb
 
 <div class="page">
 
-  <a class="title-header" href="https://herosproof.github.io">
+  <a class="title-header" href="https://herosproof.com/">
     <img class="title-logo-img" id="title-logo" alt="Hero's Proof" onerror="this.style.display='none';document.getElementById('title-emblem').style.display='block';">
     <span class="title-emblem" id="title-emblem" style="display:none">🥁</span>
     <div class="title-game-name">BEAT CHALLENGE<br>ビートチャレンジ</div>
@@ -254,7 +258,7 @@ footer{margin-top:48px;text-align:center;padding:26px 0;border-top:1px solid rgb
   </section>
 
   <div class="hub-row">
-    <a href="https://herosproof.github.io" class="btn-hub">🏠 Home / ホーム</a>
+    <a href="https://herosproof.com/" class="btn-hub">🏠 Home / ホーム</a>
   </div>
 
   <footer>
