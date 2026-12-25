@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" translate="no">
+<html lang="en" translate="no" class="hp-shell">
 <head>
 <meta charset="UTF-8">
 <meta name="google" content="notranslate">
@@ -179,6 +179,25 @@ footer{margin-top:48px;text-align:center;padding:26px 0;border-top:1px solid rgb
 .speed-row button{min-height:44px;}
 .exit-btn{min-width:44px;min-height:44px;}
 </style>
+<link rel="stylesheet" href="/quest-kit/shell.css?v=1">
+<script src="/quest-kit/shell.js?v=1"></script>
+<style>
+/* ── layout for this quest (shared parts: /quest-kit/shell.css) ── */
+.page{position:relative;max-width:960px;padding-bottom:0;}
+.hp-play .hp-home{display:none;}
+.intro{margin:12px 0 14px;line-height:1.7;}.pick-label{margin-bottom:12px;}.set-grid{margin-bottom:18px;}.speed-row{margin-bottom:6px;}
+.btn-hint{margin:0;color:#f8f0c0;font-size:.95rem;}
+@media(max-width:519px){.set-grid{grid-template-columns:1fr 1fr;gap:10px;}.set-card{padding:12px 8px;}
+ .word-cell{min-height:0;height:calc((100svh - 124px)/4);padding:6px;gap:2px;}.lumi-whistle{margin-top:14px;}}
+.hp-play .page{padding-top:16px;}
+.w-jp{font-size:.95rem!important;}
+@media(min-width:700px){
+  .set-grid{grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:12px;}.set-card{padding:12px 10px;}.set-card.create{min-height:0;}.set-card .ico{font-size:2rem;margin-bottom:5px;}
+  .intro{margin:8px 0;font-size:.95rem;}.pick-label,.speed-label{margin-bottom:8px;}
+  .word-cell{min-height:clamp(150px,24vh,210px);}.word-cell .w-ico{font-size:4rem;}.word-cell .w-ico img{width:84px;height:84px;}.word-cell .w-en{font-size:1.7rem;}
+  .lumi-whistle{margin:14px auto 0;}.lumi-whistle img{width:auto;height:clamp(130px,25vh,260px);}
+}
+</style>
 </head>
 <body>
 
@@ -223,6 +242,7 @@ footer{margin-top:48px;text-align:center;padding:26px 0;border-top:1px solid rgb
 </div>
 
 <div class="page">
+  <a class="hp-home" href="https://herosproof.com/" aria-label="Home / ホーム">🏠<span class="w">ホーム</span></a>
 
   <a class="title-header" href="https://herosproof.com/">
     <img class="title-logo-img" id="title-logo" alt="Hero's Proof" onerror="this.style.display='none';document.getElementById('title-emblem').style.display='block';">
@@ -240,9 +260,8 @@ footer{margin-top:48px;text-align:center;padding:26px 0;border-top:1px solid rgb
     <div class="set-grid" id="set-grid"></div>
     <p class="speed-label">▸ Speed · スピード ◂</p>
     <div class="speed-row" id="speed-row"></div>
-    <button class="big-btn" id="start-btn" disabled>▶ START</button>
-    <p class="btn-hint" id="start-hint">Choose a set above first! · まずセットを選んでね</p>
     <p class="audio-warn" id="audio-warn">⚠ The beat music couldn't load — check that beat_challenge.mp3 is next to index.html<br>ビート音楽が読み込めませんでした。</p>
+    <div class="hp-dock"><p class="btn-hint" id="start-hint">Choose a set above first! · まずセットを選んでね</p><button class="hp-go" id="start-btn" disabled>▶ はじめる<small>START</small></button></div>
   </section>
 
   <!-- ════════════ PLAY ════════════ -->
@@ -262,7 +281,7 @@ footer{margin-top:48px;text-align:center;padding:26px 0;border-top:1px solid rgb
   </div>
 
   <footer>
-    <p class="footer-text">Hero's Proof <span>勇者の証</span><br>Made with 💜 for elementary English learners · 小学生の英語学習のために</p>
+    <p class="footer-text">Hero's Proof <span>勇者の証</span><br>Made with 💜 for English learners, Grade 5 and up · 小学5年生からの英語学習のために</p>
   </footer>
 
 </div>
@@ -506,7 +525,7 @@ function renderRound(r){
 }
 
 /* ── Screen + VN helpers ── */
-function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');}
+function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');document.body.classList.toggle('hp-play',id==='screen-play');window.scrollTo(0,0);}
 const vn=document.getElementById('vn'),vnEn=document.getElementById('vn-en'),vnJp=document.getElementById('vn-jp'),vnCue=document.getElementById('vn-cue'),vnBtns=document.getElementById('vn-btns');
 function vnShow(line,withButtons){
   vnEn.innerHTML=line.en;vnJp.textContent=line.jp;
