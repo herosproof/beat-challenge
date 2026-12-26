@@ -5,8 +5,8 @@
 <meta name="google" content="notranslate">
 <script src="/icons/icons.js?v=2"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="favicon.png">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
 <title>Beat Challenge · ビートチャレンジ — Hero's Proof</title>
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Fredoka:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@400;500;700;900&family=Kosugi+Maru&display=swap" rel="stylesheet">
 <style>
@@ -179,7 +179,8 @@ footer{margin-top:48px;text-align:center;padding:26px 0;border-top:1px solid rgb
 .speed-row button{min-height:44px;}
 .exit-btn{min-width:44px;min-height:44px;}
 </style>
-<link rel="stylesheet" href="/quest-kit/shell.css?v=1">
+<link rel="stylesheet" href="/quest-kit/shell.css?v=2">
+<link rel="stylesheet" href="/quest-kit/glow.css?v=1">
 <script src="/quest-kit/shell.js?v=1"></script>
 <style>
 /* ── layout for this quest (shared parts: /quest-kit/shell.css) ── */
@@ -318,7 +319,7 @@ const sfxFanfare=()=>{[523,659,784,1047].forEach((f,i)=>setTimeout(()=>tone(f,'s
    ══════════════════════════════════════════════════════════════ */
 const AUDIO_FILE = 'beat_challenge.mp3';
 const LUMI_IMG   = 'lumi_tehepero.png';
-document.getElementById('title-logo').src='logo.png';
+document.getElementById('title-logo').src='/assets/logo.webp';
 
 /* ══════════════════════════════════════════════════════════════
    BEAT TIMING — from your Audacity labels (seconds).
